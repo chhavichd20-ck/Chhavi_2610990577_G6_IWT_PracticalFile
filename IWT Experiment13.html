@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card Layout</title>
+    <style>
+        /* 1. Global Box-Sizing Rule */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            /* Using margin to center the card on the page */
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 2. Product Card Container */
+        .product-card {
+            /* Width and Height control */
+            width: 320px;
+            height: 440px;
+            
+            /* Background and Borders */
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            
+            /* Padding for internal spacing */
+            padding: 20px;
+            
+            /* Margin for external spacing */
+            margin: 10px;
+            
+            /* Subtle shadow for depth */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 180px;
+            background-color: #e9ecef;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6c757d;
+            font-size: 14px;
+        }
+
+        .product-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333333;
+            margin: 15px 0 5px 0;
+        }
+
+        .product-price {
+            font-size: 16px;
+            color: #007bff;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .product-button {
+            width: 100%;
+            padding: 12px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .product-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="product-card">
+        <div class="product-image">Product Image</div>
+        <div>
+            <div class="product-title">Wireless Headphones</div>
+            <div class="product-price">$99.99</div>
+        </div>
+        <button class="product-button">Add to Cart</button>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - CSS Selectors & Specificity</title>
+    
+    <style>
+        /* ==========================================
+           1. INHERITANCE
+           Properties like font-family and color set on 
+           the body are inherited by all child elements 
+           inside it (like paragraphs and lists).
+           ========================================== */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333333; /* Inherited text color */
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 40px;
+        }
+
+        /* ==========================================
+           2. ELEMENT SELECTOR
+           Targets HTML tags directly (e.g., all <h1> tags).
+           ========================================== */
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+
+        /* ==========================================
+           3. ID SELECTOR (#)
+           Targets a unique element with a specific ID. 
+           IDs have high specificity.
+           ========================================== */
+        #main-profile {
+            border-top: 6px solid #3498db;
+        }
+
+        /* ==========================================
+           4. CLASS SELECTOR (.)
+           Targets any element sharing the same class name.
+           ========================================== */
+        .student-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 30px;
+            max-width: 450px;
+            margin: 0 auto;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .bio {
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        /* ==========================================
+           5. ATTRIBUTE SELECTOR ([...])
+           Targets elements based on the presence or value 
+           of an HTML attribute.
+           ========================================== */
+        [data-level="senior"] {
+            border: 2px solid #e67e22; /* Adds an orange border to senior students */
+        }
+
+        [data-status="active"] {
+            background-color: #e8f8f5;
+            color: #16a085;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+
+        /* ==========================================
+           6. COMBINED SELECTOR (Descendant Selector)
+           Targets <li> elements that live specifically 
+           inside a container with the class .skills-list.
+           ========================================== */
+        .skills-list li {
+            background-color: #ecf0f1;
+            padding: 6px 10px;
+            margin-bottom: 6px;
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+
+        /* ==========================================
+           7. SPECIFICITY DEMONSTRATION
+           - Element selector (p) has low specificity.
+           - Class selector (.special-bio) has higher 
+             specificity and will override the element rule.
+           ========================================== */
+        p {
+            color: #666666; /* Standard paragraph color */
+        }
+
+        .special-bio {
+            color: #8e44ad; /* Overrides the element selector because classes beat elements */
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Student Management Portal</h1>
+
+    <!-- ID Selector (#main-profile) and Attribute Selector (data-level="senior") in action -->
+    <div id="main-profile" class="student-card" data-level="senior">
+        <h2>Alex Johnson</h2>
+        
+        <!-- Standard Paragraph (Inherits body font, styled by element selector) -->
+        <p class="bio">Computer Science Major | Class of 2027</p>
+        
+        <!-- Specificity in action: .special-bio overrides the general 'p' color selector -->
+        <p class="bio special-bio">Passionate about web development, UI/UX design, and artificial intelligence algorithms.</p>
+        
+        <h3>Core Skills:</h3>
+        
+        <!-- Combined Selector (.skills-list li) styles these list items -->
+        <ul class="skills-list">
+            <li>HTML5 & Advanced CSS</li>
+            <li>JavaScript (ES6+)</li>
+            <li>Python & Data Structures</li>
+        </ul>
+
+        <!-- Attribute Selector ([data-status="active"]) styles this badge -->
+        <div data-status="active">Status: Active & Enrolled</div>
+    </div>
+
+</body>
+</html>

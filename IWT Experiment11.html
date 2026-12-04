@@ -1,0 +1,93 @@
+/* --- EXTERNAL CSS & TYPOGRAPHY --- */
+body {
+    font-family: Arial, sans-serif; /* Typography */
+    line-height: 1.6;
+    background-color: #f4f4f9; /* Color using Hex code */
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* --- ELEMENT SELECTOR --- */
+header {
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* --- CLASS SELECTOR --- */
+.card {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* --- ID SELECTOR --- */
+#highlight-text {
+    color: #e74c3c;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner CSS Demo</title>
+    
+    <!-- LINK TO EXTERNAL CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- INTERNAL CSS -->
+    <style>
+        .internal-box {
+            background-color: #e8f8f5;
+            border-left: 5px solid #1abc9c;
+            padding: 10px 15px;
+            margin-top: 15px;
+        }
+        
+        .units-demo {
+            font-size: 1.1rem; /* Using rem units */
+            width: 90%;        /* Using percentage units */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Styled via External CSS (Element Selector) -->
+    <header>
+        <h1>Welcome to My CSS Guide</h1>
+        <p>This header uses an external stylesheet.</p>
+    </header>
+
+    <!-- Styled via External CSS (Class & ID Selectors) -->
+    <div class="card">
+        <h2>1. Selectors and Typography</h2>
+        <p>This paragraph uses standard body typography. However, <span id="highlight-text">this specific word</span> is styled using an ID selector.</p>
+        
+        <!-- Styled via Internal CSS -->
+        <div class="internal-box">
+            <p>This callout box is styled using <strong>Internal CSS</strong> located inside the <code>&lt;style&gt;</code> tag in the head section.</p>
+        </div>
+    </div>
+
+    <!-- Styled via Inline CSS -->
+    <div class="card units-demo">
+        <h2>2. Inline CSS Example</h2>
+        <p>Units like <code>rem</code> and percentages (<code>%</code>) scale smoothly across screens.</p>
+        
+        <!-- INLINE CSS applied directly using the style attribute -->
+        <p style="color: #8e44ad; font-style: italic; font-size: 14px; background-color: #f3e5f5; padding: 10px; border-radius: 4px;">
+            This exact paragraph is styled using <strong>Inline CSS</strong> directly on the HTML tag. 
+        </p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Validated Form</title>
+</head>
+<body>
+
+    <h2>Simple Registration Form</h2>
+
+    <form>
+        <!-- Name: Must not be empty, at least 3 characters -->
+        <label>Full Name (Required, min 3 letters):</label><br>
+        <input type="text" name="fullname" required minlength="3"><br><br>
+
+        <!-- Email: Browser checks for '@' automatically -->
+        <label>Email Address (Required):</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <!-- Password: Must be at least 6 characters -->
+        <label>Password (Min 6 characters):</label><br>
+        <input type="password" name="password" required minlength="6"><br><br>
+
+        <!-- Age: Must be a number between 18 and 100 -->
+        <label>Age (Between 18 and 100):</label><br>
+        <input type="number" name="age" required min="18" max="100"><br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
+
+
+

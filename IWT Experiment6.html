@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Portal</title>
+</head>
+<body>
+
+    <h1>College Student Registration Portal</h1>
+    <p>Please fill out the form below to register for the upcoming semester.</p>
+
+    <!-- The <form> element wraps all input controls -->
+    <form action="#" method="POST">
+
+        <!-- 1. TEXT FIELD -->
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+        <!-- 2. EMAIL FIELD (a type of text field) -->
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="student@college.edu" required><br><br>
+
+        <!-- 3. PASSWORD FIELD -->
+        <label for="password">Create Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <!-- 4. RADIO BUTTONS (Choose one option) -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <!-- 5. DROPDOWN LIST -->
+        <label for="department">Select Department / Major:</label><br>
+        <select id="department" name="department">
+            <option value="cs">Computer Science</option>
+            <option value="eng">Mechanical Engineering</option>
+            <option value="bus">Business Administration</option>
+            <option value="art">Fine Arts</option>
+        </select><br><br>
+
+        <!-- 6. CHECKBOXES (Choose multiple options) -->
+        <label>Extracurricular Interests (Check all that apply):</label><br>
+        <input type="checkbox" id="sports" name="interest" value="sports">
+        <label for="sports">Sports Club</label><br>
+        
+        <input type="checkbox" id="coding" name="interest" value="coding">
+        <label for="coding">Coding Club</label><br>
+        
+        <input type="checkbox" id="music" name="interest" value="music">
+        <label for="music">Music Club</label><br><br>
+
+        <!-- 7. TEXT AREA (For multi-line text) -->
+        <label for="address">Permanent Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="30" placeholder="Enter your full address here..."></textarea><br><br>
+
+        <!-- 8. BUTTONS -->
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
+</html>
